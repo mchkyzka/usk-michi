@@ -1,0 +1,123 @@
+/* --- 1. RESET & LAYOUT --- */
+* { box-sizing: border-box; } /* Biar padding nggak ngerusak lebar elemen */
+
+body {
+    font-family: 'Inter', -apple-system, sans-serif; /* Font modern modern */
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 40px 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.title {
+    margin-bottom: 30px;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+/* --- 2. TOMBOL & AKSI --- */
+.btn-tambah {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+    margin-bottom: 20px;
+    transition: 0.2s;
+}
+
+.btn-tambah:hover { background-color: #0056b3; }
+
+.action-group {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.btn-edit, .btn-hapus {
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    text-decoration: none;
+    color: white;
+}
+
+.btn-edit { background-color: #ffc107; color: #000; }
+.btn-hapus { background-color: #dc3545; }
+
+/* --- 3. TABEL CLEAN --- */
+.table-wrapper {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    overflow: hidden; /* Biar radius-nya rapi */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #f8f9fa;
+    color: #666;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 18px 15px;
+    border-bottom: 2px solid #eee;
+    text-align: left;
+}
+
+td {
+    padding: 16px 15px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 15px;
+}
+
+tr:last-child td { border-bottom: none; } /* Baris terakhir tanpa garis */
+
+.badge {
+    background: #e9ecef;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #495057;
+}
+
+/* --- 4. RESPONSIVE (HP) --- */
+@media (max-width: 768px) {
+    th { display: none; } /* Sembunyikan header tabel di HP */
+    
+    td {
+        display: block;
+        text-align: right;
+        padding: 10px 15px;
+        border: none;
+    }
+
+    td::before {
+        content: attr(data-label); /* Munculkan teks dari HTML data-label */
+        float: left;
+        font-weight: bold;
+        color: #888;
+    }
+
+    tr {
+        display: block;
+        border-bottom: 5px solid #f8f9fa;
+        padding: 10px 0;
+    }
+
+    .action-group {
+        justify-content: flex-end;
+        padding-top: 10px;
+    }
+}

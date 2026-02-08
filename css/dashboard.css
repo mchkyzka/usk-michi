@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f4f8;
+    color: #334155;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dashboard-wrapper {
+    width: 100%;
+    max-width: 1000px;
+    padding: 20px;
+}
+
+/* Header */
+.main-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.brand i {
+    font-size: 2.5rem;
+    color: #2563eb;
+}
+
+.brand h1 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.brand h1 span {
+    color: #2563eb;
+}
+
+.main-header p {
+    color: #64748b;
+    font-size: 1.1rem;
+}
+
+/* Grid Dua Kolom */
+.menu-selection {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.card-item {
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 40px;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+}
+
+.card-item:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 40px -10px rgba(0, 0, 0, 0.1);
+    border-color: #2563eb;
+}
+
+/* Icons */
+.card-icon {
+    width: 90px;
+    height: 90px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.card-icon i {
+    font-size: 2.5rem;
+    color: white;
+}
+
+.blue-gradient { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
+.green-gradient { background: linear-gradient(135deg, #10b981, #059669); }
+
+/* Content */
+.card-content h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #1e293b;
+}
+
+.card-content p {
+    font-size: 1rem;
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-weight: 700;
+    color: #2563eb;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Footer */
+.main-footer {
+    margin-top: 60px;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .menu-selection {
+        grid-template-columns: 1fr; /* Jadi tumpuk kalau di HP */
+    }
+    
+    .card-item {
+        padding: 30px;
+    }
+}
